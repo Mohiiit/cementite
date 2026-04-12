@@ -3,12 +3,12 @@ use cementite::Cementite;
 fn main() {
     let mut test_db = Cementite::new();
     
-    let key1 = String::from("foo");
-    let value1 = String::from("testing");
+    let key1 = b"foo".to_vec();
+    let value1 = b"testing".to_vec();
 
-    let key2 = String::from("bar");
-    let value2 = String::from("not-testing");
-    let value3 = String::from("not-testing-changed");
+    let key2 = b"bar".to_vec();
+    let value2 = b"not-testing".to_vec();
+    let value3 = b"not-testing-changed".to_vec();
     
     test_db.set(&key1, &value1);
     test_db.set(&key2, &value2);
