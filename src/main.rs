@@ -1,7 +1,8 @@
 use cementite::Cementite;
+use std::path::PathBuf;
 
 fn main() {
-    let mut test_db = Cementite::new();
+    let mut test_db = Cementite::new(PathBuf::from("./cementite.wal"));
     
     let key1 = b"foo".to_vec();
     let value1 = b"testing".to_vec();
